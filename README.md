@@ -69,6 +69,7 @@
 ## Facebook / Instagram
 
 - [Facebook Blueprint](https://www.facebook.com/business/learn) - Online training for Advertising on Facebook and Instagram.
+- [Maestro Facebook and Instagram Ad File Checker](https://maestrogtm.com/facebook-ad-sizes/) - Check image and video dimensions against placement requirements and export a review checklist.
 
 ## Programmatic
 
